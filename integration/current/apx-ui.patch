@@ -1,0 +1,5 @@
+--- a/core/ui/ui_menus.c
++++ b/core/ui/ui_menus.c
+@@
+-	TRN(SET_VALUE_STYLE_CENTERED, "Centered Home"), TRX(SET_VALUE_STYLE_FACTORY, "Factory Classic") };
++	TRN(SET_VALUE_STYLE_CENTERED, "Centered Home"), TRX(SET_VALUE_STYLE_FACTORY, "APX7000") };
